@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Bài tập nhóm lập trình mạng\\Bài tập nhóm lập trình mạng.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Bài tập nhóm lập trình mạng\\Server\\Chat.Server.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

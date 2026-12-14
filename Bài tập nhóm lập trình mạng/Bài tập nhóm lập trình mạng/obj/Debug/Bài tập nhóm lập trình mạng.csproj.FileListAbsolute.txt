@@ -1,0 +1,13 @@
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\obj\Debug\Bài tập nhóm lập trình mạng.csproj.AssemblyReference.cache
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\bin\Debug\Bài tập nhóm lập trình mạng.exe.config
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\bin\Debug\Bài tập nhóm lập trình mạng.exe
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\bin\Debug\Bài tập nhóm lập trình mạng.pdb
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\bin\Debug\Chat.Shared.dll
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\bin\Debug\Chat.Shared.pdb
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\obj\Debug\Bài_tập_nhóm_lập_trình_mạng.Properties.Resources.resources
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\obj\Debug\Bài tập nhóm lập trình mạng.csproj.GenerateResource.cache
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\obj\Debug\Bài tập nhóm lập trình mạng.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\obj\Debug\B_i t_p .E1D34BDF.Up2Date
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\obj\Debug\Bài tập nhóm lập trình mạng.exe
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\obj\Debug\Bài tập nhóm lập trình mạng.pdb
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\obj\Debug\Bài_tập_nhóm_lập_trình_mạng.Form1.resources

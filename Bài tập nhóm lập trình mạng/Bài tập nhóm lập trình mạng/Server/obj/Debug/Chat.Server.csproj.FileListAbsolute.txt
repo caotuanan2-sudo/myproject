@@ -1,0 +1,9 @@
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\Server\bin\Debug\Chat.Server.exe
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\Server\bin\Debug\Chat.Server.pdb
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\Server\bin\Debug\Chat.Shared.dll
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\Server\bin\Debug\Chat.Shared.pdb
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\Server\obj\Debug\Chat.Server.csproj.AssemblyReference.cache
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\Server\obj\Debug\Chat.Server.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\Server\obj\Debug\Chat.Ser.DC654D9A.Up2Date
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\Server\obj\Debug\Chat.Server.exe
+C:\Users\ADMIN\source\repos\Bài tập nhóm lập trình mạng\Bài tập nhóm lập trình mạng\Server\obj\Debug\Chat.Server.pdb
